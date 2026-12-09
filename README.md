@@ -1,3 +1,8 @@
+
+
+
+
+
 <!-- Estudante de pentester — versão final de Mauro dos Santos Baia (maurock-123)
 , pronta para o repo de perfil.
      Campos não informados (local, LinkedIn, site) foram removidos em vez de 
