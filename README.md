@@ -1,24 +1,6 @@
-## Hi there 👋
-<div align="center">\n  <img src="URL_DO_SEU_BANNER_AQUI" width="100%">\n</div>
+cd github-profile-readme
+./personalize.sh --username=seuusuario --name="Seu Nome" \
+  --email=voce@email.com --location="Cidade, BR" \
+  --linkedin=seu-linkedin --site=seusite.com \
+  --input=variants/estudante.md --output=/tmp/meu-readme.md
 
-![Typing SVG](https://herokuapp.com)
-![Kali Linux](https://shields.io)
-![Burp Suite](https://shields.io)
-![Wireshark](https://shields.io)
-[file-tag: code-generated-file-5b8a5483-7ac5-4e1a-81c4-da549d18f9c4]
-
-
-<!--
-**maurock-123/maurock-123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
